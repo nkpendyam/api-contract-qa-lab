@@ -1,0 +1,17 @@
+Command: python -m unittest -v
+Python 3.11.15
+
+test_create_returns_location_and_persists_readable_order (test_contract.OrdersContractTests.test_create_returns_location_and_persists_readable_order) ... ok
+test_duplicate_reference_does_not_overwrite (test_contract.OrdersContractTests.test_duplicate_reference_does_not_overwrite) ... ok
+test_inclusive_quantity_boundaries (test_contract.OrdersContractTests.test_inclusive_quantity_boundaries) ... ok
+test_initial_list_is_empty (test_contract.OrdersContractTests.test_initial_list_is_empty) ... ok
+test_invalid_quantities_leave_existing_order_unchanged (test_contract.OrdersContractTests.test_invalid_quantities_leave_existing_order_unchanged) ... ok
+test_malformed_json_is_rejected (test_contract.OrdersContractTests.test_malformed_json_is_rejected) ... ok
+test_missing_or_blank_reference (test_contract.OrdersContractTests.test_missing_or_blank_reference) ... ok
+test_other_content_type_is_rejected (test_contract.OrdersContractTests.test_other_content_type_is_rejected) ... ok
+test_unknown_order (test_contract.OrdersContractTests.test_unknown_order) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.241s
+
+OK
