@@ -7,4 +7,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -m unittest -v
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run independent Python cases
+        run: python -m unittest -v
+      - name: Install pinned Newman
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Run Postman collection on loopback
+        run: python run_postman.py
